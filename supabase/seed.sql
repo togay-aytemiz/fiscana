@@ -1,0 +1,2 @@
+-- Seed data is no longer needed as we handle default categories via Database Trigger code.
+-- This file is intentionally left empty to prevent re-seeding of '0000...' legacy categories.
